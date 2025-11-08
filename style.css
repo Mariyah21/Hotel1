@@ -1,0 +1,22 @@
+*{
+     font-family: "Dancing Script", cursive;
+
+}
+
+
+.bg-image{
+     background-image: url(./pexels-chanwalrus-958546.jpg);
+      background-size: contain;   /*fill entire area*/
+      background-position: center;  /*center the image*/
+      background-repeat: no-repeat;
+      height: 700px;
+}
+.menu{
+     display: grid;
+     grid-template-columns: repeat(3,1fr);
+     gap: 1rem;
+}
+
+.card:hover{
+     transform: translateY(-5px);
+}
